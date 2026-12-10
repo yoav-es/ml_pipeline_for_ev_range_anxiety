@@ -1,0 +1,31 @@
+# CI: runs on every push and pull request, and on demand (Actions tab).
+# A learning project: actions are pinned to their major version, without
+# Dependabot, so it needs no upkeep.
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    name: Install and import
+    runs-on: ubuntu-latest
+    env:
+      MPLBACKEND: Agg  # draw charts without a screen
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      # The dataset (data/ev_adoption.csv) is not in the repository, so the
+      # notebook cannot run here: check the package compiles and imports
+      - name: Compile and import the package
+        run: python -m compileall -q src && python -c "import src.data_utils, src.feature_handling"

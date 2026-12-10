@@ -11,7 +11,7 @@ A machine learning pipeline to analyze and predict electric vehicle (EV) adoptio
 
 ## Quick Highlights
 
-- **Notebook**: `notebooks/ev_adoption_analysis.ipynb` — End-to-end data analysis, modeling, and results
+- **Notebook**: `ml_pipeline.ipynb` — End-to-end data analysis, modeling, and results
 - **Package**: `ev_pipeline/` — Modular helpers for data loading, preprocessing, feature engineering, and modeling
 - **Environment**: Python 3.10+ with core scientific and ML libraries
 - **Execution**: Supports local CLI and interactive Jupyter workflows
@@ -31,7 +31,7 @@ A machine learning pipeline to analyze and predict electric vehicle (EV) adoptio
 
 ## Project Structure
 
-- `notebooks/ev_adoption_analysis.ipynb` — Primary interactive analysis notebook
+- `ml_pipeline.ipynb` — Primary interactive analysis notebook
 - `ev_pipeline/` — Python source package containing modular helpers (data loading, processing, analysis, visualization)
 - `tests/` — Unit and integration tests
 - `scripts/` — Helper and automation scripts
