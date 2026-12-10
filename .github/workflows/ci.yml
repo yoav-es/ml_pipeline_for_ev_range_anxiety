@@ -28,4 +28,4 @@ jobs:
       # The dataset (data/ev_adoption.csv) is not in the repository, so the
       # notebook cannot run here: check the package compiles and imports
       - name: Compile and import the package
-        run: python -m compileall -q src && python -c "import src.data_utils, src.feature_handling"
+        run: python -m compileall -q src && python -c "import src.data_utils, src.ml_utils"
