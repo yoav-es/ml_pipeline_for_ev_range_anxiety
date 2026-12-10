@@ -1,5 +1,12 @@
 # EV Adoption Prediction Pipeline
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+
 A machine learning pipeline to analyze and predict electric vehicle (EV) adoption based on user demographics, behavioral, and vehicle characteristics. The project delivers a reproducible workflow for identifying key predictors associated with willingness to buy an EV.
 
 ## Quick Highlights
